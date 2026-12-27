@@ -52,7 +52,7 @@
   <li><strong>LED RGB</strong> - Utilizado para fornecer feedback visual com diferentes cores.</li>
   <li><strong>Buzzer</strong> - Para emitir sons de alerta ou feedback.</li>
   <li><strong>Wokwi</strong> - Simulador online para testar circuitos e projetos em microcontroladores, utilizado para a simulação e visualização do circuito.</li>
-<li><strong>Wokwi Integrado ao Visual Studio Code</strong> - Wokwi integrado ao Visual Studio Code para testar circuitos e projetos em microcontroladores, utilizado para a simulação e visualização do circuito na prórpia IDE.</li>
+<li><strong>Wokwi Integrado ao Visual Studio Code</strong> - Wokwi integrado ao Visual Studio Code para testar circuitos e projetos em microcontroladores, utilizado para a simulação e visualização do circuito na própria IDE.</li>
   <li><strong>CMake</strong> - Ferramenta de automação de construção usada para gerenciar o processo de compilação do código.</li>
  </ul>
 
@@ -154,10 +154,10 @@
     <ol>
         <li>Abra o <strong>Prompt de Comando</strong> ou o terminal de sua preferência.</li>
         <li>Clone o repositório usando o Git:
-            <pre><code>git clone https://github.com/seu-usuario/seu-repositorio.git</code></pre>
+            <pre><code>git clone https://github.com/sunHelen12/Teclado-Matricial.git</code></pre>
         </li>
         <li>Entre no diretório do projeto:
-            <pre><code>cd seu-repositorio</code></pre>
+            <pre><code>cd Teclado-Matricial</code></pre>
         </li>
     </ol>
     <h2>Simulação no Wokwi</h2>
